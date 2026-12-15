@@ -59,7 +59,7 @@
       "thumbnail": "systems/neon-city-overdrive-unofficial/assets/ncou-setup.webp"
     }
   ],
-  "version": "13.0.3",
+  "version": "13.0.4",
   "compatibility": {
     "minimum": "13.348",
     "verified": "13.348"
@@ -77,7 +77,7 @@
   "packFolders": [],
   "socket": false,
   "manifest": "https://github.com/neovatar/neon-city-overdrive-unofficial/releases/latest/download/system.json",
-  "download": "https://github.com/neovatar/neon-city-overdrive-unofficial/releases/download/release-13.0.3/ncou.zip",
+  "download": "https://github.com/neovatar/neon-city-overdrive-unofficial/releases/download/snapshot-13.0.4/ncou.zip",
   "background": "systems/neon-city-overdrive-unofficial/assets/ncou-setup.webp",
   "grid": {
     "type": 1,
