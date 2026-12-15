@@ -11,10 +11,10 @@ esac
 
 VERSION="${TYPE}-${SEMVER}"
 
-echo "Updating module.json with version $VERSION"
-sed -i -E "s/\"version\": \"([a-z]+-)?[0-9]+\.[0-9]+\.[0-9]+\"/\"version\": \"${SEMVER}\"/; s#(\"download\": \"[^\"]*/download/)([a-z]+-)?[0-9]+\.[0-9]+\.[0-9]+(/)#\1${VERSION}\3#" module.json
+echo "Updating system.json with version $VERSION"
+sed -i -E "s/\"version\": \"([a-z]+-)?[0-9]+\.[0-9]+\.[0-9]+\"/\"version\": \"${SEMVER}\"/; s#(\"download\": \"[^\"]*/download/)([a-z]+-)?[0-9]+\.[0-9]+\.[0-9]+(/)#\1${VERSION}\3#" system.json
 
-FILES=(module.json)
+FILES=(system.json)
 
 if [[ "$TYPE" == "release" ]]; then
   echo "Updating README.md with version $VERSION"
