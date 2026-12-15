@@ -22,15 +22,15 @@ if [[ "$TYPE" == "release" ]]; then
   FILES+=(README.md)
 fi
 
-# echo "Committing ${FILES[*]}"
-# git add "${FILES[@]}"
-# git commit -m "build: $VERSION"
+echo "Committing ${FILES[*]}"
+git add "${FILES[@]}"
+git commit -m "build: $VERSION"
 
-# echo "Pushing changes"
-# git push
+echo "Pushing changes"
+git push
 
-# echo "Creating tag $VERSION"
-# git tag -m "$VERSION" "$VERSION"
+echo "Creating tag $VERSION"
+git tag -m "$VERSION" "$VERSION"
 
-# echo "Pushing tag $VERSION"
-# git push origin "$VERSION"
+echo "Pushing tag $VERSION"
+git push origin "$VERSION"
